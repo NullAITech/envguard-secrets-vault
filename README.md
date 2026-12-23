@@ -4,7 +4,7 @@
 
 # EnvGuard Secrets Vault (`v2.7.0`)
 
-[![Zoth Studio v2 Dossier](https://img.shields.io/badge/Zoth_Studio_v2-Dossier-E8C46A?style=flat-square)](https://zoth.nullai.tech/tools/envguard-secrets-vault)
+[![Zoth Studio v2 Dossier](https://img.shields.io/badge/Zoth_Studio_v2-Dossier-E8C46A?style=flat-square)](https://zoth.tech/tools/envguard-secrets-vault)
 [![Loopback Daemon](https://img.shields.io/badge/Daemon-127.0.0.1%3A8088-38BDF8?style=flat-square)](http://127.0.0.1:8088)
 [![Cipher](https://img.shields.io/badge/Cipher-PBKDF2_600k_+_AES--256--CTR--HMAC-046C4E?style=flat-square)](#architecture)
 [![MCP Server](https://img.shields.io/badge/MCP-11_Stdio_Tools-7A5912?style=flat-square)](#cli--mcp-usage)
@@ -21,7 +21,7 @@ Zero-dependency `.env` secret scanner, credential masker, authenticated **PBKDF2
 | **Tool ID** | `envguard-secrets-vault` (`v2.7.0`) |
 | **Category** | `Security & Recon` |
 | **Loopback Server** | `http://127.0.0.1:8088` (`server.py --host 127.0.0.1 --port 8088`) |
-| **Zoth Studio v2 Route** | `https://zoth.nullai.tech/tools/envguard-secrets-vault` / `http://127.0.0.1:3000/tools/envguard-secrets-vault` |
+| **Zoth Studio v2 Route** | `https://zoth.tech/tools/envguard-secrets-vault` / `http://127.0.0.1:3000/tools/envguard-secrets-vault` |
 | **Cryptography** | `PBKDF2-HMAC-SHA256` (`600,000` default, bounded `[100,000, 2,000,000]`) + `AES-256-CTR` (128-bit counter, NIST FIPS 197) + `HMAC-SHA256` Encrypt-then-MAC |
 | **MCP Protocol** | JSON-RPC 2.0 over `stdio` (`python3 -m envguard_secrets_vault mcp` — 11 tools) |
 | **License & Pricing** | MIT — 100% Free & Open-Access (zero paywalls) |
@@ -36,7 +36,7 @@ Zero-dependency `.env` secret scanner, credential masker, authenticated **PBKDF2
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/envguard-secrets-vault.git
+git clone https://github.com/NullAITech/envguard-secrets-vault.git
 cd envguard-secrets-vault
 pip install -e .
 
@@ -122,4 +122,4 @@ python3 -m envguard_secrets_vault test
 
 ---
 
-Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform · [GitHub](https://github.com/1nc0gn30/envguard-secrets-vault) · [nullai.tech](https://nullai.tech)
+Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform · [GitHub](https://github.com/NullAITech/envguard-secrets-vault) · [nullai.tech](https://nullai.tech)
